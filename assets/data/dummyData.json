@@ -1,0 +1,62 @@
+[
+  {
+    "title": "What is React Native?",
+    "answers": ["Framework", "Football player", "Whatever", "Bla"],
+    "correctAnswer": "Framework"
+  },
+  {
+    "title": "Which language is primarily used with React Native?",
+    "answers": ["Python", "JavaScript", "C++", "Ruby"],
+    "correctAnswer": "JavaScript"
+  },
+  {
+    "title": "Who developed React Native?",
+    "answers": ["Google", "Microsoft", "Facebook", "Amazon"],
+    "correctAnswer": "Facebook"
+  },
+  {
+    "title": "What does JSX stand for?",
+    "answers": [
+      "Java Syntax Extension",
+      "JavaScript XML",
+      "JSON Syntax Exchange",
+      "Java Super eXtension"
+    ],
+    "correctAnswer": "JavaScript XML"
+  },
+  {
+    "title": "Which platform can React Native apps run on?",
+    "answers": ["iOS only", "Android only", "iOS and Android", "Windows only"],
+    "correctAnswer": "iOS and Android"
+  },
+  {
+    "title": "Why is React Native popular among developers?",
+    "answers": [
+      "Because it allows developers to write mobile apps using JavaScript and share a large portion of the code across iOS and Android.",
+      "Because it is the only way to develop mobile applications without writing any code at all.",
+      "Because it was developed by Facebook and automatically integrates with every Facebook feature without configuration.",
+      "Because it works only for simple projects and cannot be used for complex applications."
+    ],
+    "correctAnswer": "Because it allows developers to write mobile apps using JavaScript and share a large portion of the code across iOS and Android."
+  },
+  {
+    "title": "What is the main advantage of using JSX in React Native?",
+    "answers": [
+      "JSX allows developers to write UI code that looks very similar to HTML, making it easier to visualize the structure of components while still using the full power of JavaScript.",
+      "JSX automatically translates every component into machine code without any need for compilation or build processes.",
+      "JSX is used only for styling in React Native, replacing the need for CSS or external design libraries.",
+      "JSX was created only to make React Native compatible with old versions of JavaScript and is no longer necessary."
+    ],
+    "correctAnswer": "JSX allows developers to write UI code that looks very similar to HTML, making it easier to visualize the structure of components while still using the full power of JavaScript."
+  },
+  {
+    "title": "How does React Native differ from traditional native development?",
+    "answers": [
+      "React Native allows developers to write once in JavaScript and run the code on both iOS and Android, whereas traditional native development requires separate codebases in Swift/Objective-C for iOS and Java/Kotlin for Android.",
+      "React Native applications are written entirely in HTML and CSS and then converted automatically to native apps without using any JavaScript.",
+      "Traditional native development requires a deep knowledge of operating system internals, while React Native generates apps that run only inside a web browser.",
+      "React Native is used only for prototyping, while native development is required to build any real-world application."
+    ],
+    "correctAnswer": "React Native allows developers to write once in JavaScript and run the code on both iOS and Android, whereas traditional native development requires separate codebases in Swift/Objective-C for iOS and Java/Kotlin for Android."
+  }
+]
